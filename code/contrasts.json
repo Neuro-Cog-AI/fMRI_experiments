@@ -1,0 +1,83 @@
+{
+    "GD - GS |visual|pp > lr - sr|visual|pp": {
+        "task": "MAIN",
+        "name": "GD - GS |audio|pp > lr - sr|audio|pp",
+        "weights": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.125,
+            0.125,
+            -0.125,
+            -0.125,
+            0.0,
+            0.0,
+            -0.5,
+            0.5
+        ],
+        "description": null
+    },
+    "GD - GS |audio|pp > lr - sr|audio|pp": {
+        "task": "MAIN",
+        "name": "GD - GS |audio|pp > lr - sr|audio|pp",
+        "weights": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.125,
+            0.125,
+            -0.125,
+            -0.125,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            -0.5,
+            0.5,
+            0.0,
+            0.0
+        ],
+        "description": null
+    },
+    "audio > visual": {
+        "task": "MAIN",
+        "name": "audio > visual",
+        "weights": [
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            -0.1,
+            -0.1,
+            -0.1,
+            -0.1,
+            0.1,
+            0.1,
+            0.1,
+            0.1,
+            -0.1,
+            -0.1,
+            -0.1,
+            -0.1,
+            0.1,
+            0.1,
+            -0.1,
+            -0.1
+        ],
+        "description": null
+    }
+}
